@@ -1,3 +1,5 @@
+import heroIllustration from "../assets/img/hero-section-illustration.png";
+
 const HeroSection = () => {
   return (
     <div className="container">
@@ -10,10 +12,7 @@ const HeroSection = () => {
           className="text-primery text-5xl w-fit font-vazir  font-bold">
           مهارت بیاموزید. آینده را بسازید.
         </h1>
-        <img
-          src="./src/assets/img/hero-section-illustration.png"
-          alt="hero-section-img"
-        />
+        <img src={heroIllustration} alt="hero-section-img" />
         <div className="flex flex-col gap-2">
           <div className="flex justify-between items-center bg-white rounded-lg py-4 px-2">
             🔍
