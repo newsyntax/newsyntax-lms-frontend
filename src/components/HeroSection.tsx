@@ -16,7 +16,11 @@ const HeroSection = () => {
           className="text-primery text-5xl w-fit font-vazir  font-bold">
           مهارت بیاموزید. آینده را بسازید.
         </h1>
-        <img src={heroIllustration} alt="hero-section-img" />
+        <img
+          className="mx-auto"
+          src={heroIllustration}
+          alt="hero-section-img"
+        />
         <div className="flex flex-col gap-2">
           <div className="flex justify-between items-center bg-white rounded-lg p-3">
             <MagnifyingGlassIcon className="size-6 text-primery-shade-1" />
