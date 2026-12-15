@@ -1,1 +1,45 @@
 @import "tailwindcss";
+
+html {
+  direction: rtl;
+  @apply bg-primery-bg-color font-vazir font-medium;
+}
+
+@font-face {
+  font-family: "vazir";
+  src: url("/src/assets/font/Vazir-Thin.woff");
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: "vazir";
+  src: url("/src/assets/font/Vazir.woff");
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: "vazir";
+  src: url("/src/assets/font/Vazir-Medium.woff");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "vazir";
+  src: url("/src/assets/font/Vazir-Bold.woff");
+  font-weight: 900;
+}
+
+@theme {
+  /* color */
+  --color-primery-bg-color: #f1f4eb;
+  --color-primery: #0e3a2b;
+  --color-primery-tint-1: #e2ebda;
+  --color-primery-shade-1: #75867c;
+
+  /* font */
+  --font-vazir: "vazir";
+}
+
+.container {
+  @apply mr-auto ml-auto px-2;
+}
