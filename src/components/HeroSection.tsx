@@ -18,14 +18,14 @@ const HeroSection = () => {
         </h1>
         <img src={heroIllustration} alt="hero-section-img" />
         <div className="flex flex-col gap-2">
-          <div className="flex justify-between items-center bg-white rounded-lg p-2">
+          <div className="flex justify-between items-center bg-white rounded-lg p-3">
             <MagnifyingGlassIcon className="size-6 text-primery-shade-1" />
             <input
               type="text"
               placeholder="چه میخواهید یاد بگیرید؟"
               className="outline-none text-primery placeholder:text-primery-shade-1"
             />
-            <div className="bg-primery rounded-sm size-8 flex justify-center items-center">
+            <div className="bg-primery rounded-sm size-10 flex justify-center items-center">
               <ArrowLeftIcon className="size-5 text-white" />
             </div>
           </div>
