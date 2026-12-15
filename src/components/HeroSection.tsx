@@ -1,11 +1,15 @@
 import heroIllustration from "../assets/img/hero-section-illustration.png";
+import { MagnifyingGlassIcon } from "@heroicons/react/24/outline";
+import { ArrowLeftIcon } from "@heroicons/react/24/outline";
+import { SparklesIcon } from "@heroicons/react/24/solid";
 
 const HeroSection = () => {
   return (
     <div className="container">
       <div className="mt-8 flex flex-col gap-8">
-        <span className="p-2 block w-fit   bg-primery-tint-1 border border-primery text-sm rounded-full text-primery">
+        <span className="p-2  w-fit flex flex-row-reverse items-center gap-2  bg-primery-tint-1 border border-primery text-sm rounded-full text-primery">
           اندکی کنجکاوی، آینده‌ای تازه
+          <SparklesIcon className="size-4 text-primery" />
         </span>
         <h1
           style={{ lineHeight: "130%" }}
@@ -14,15 +18,15 @@ const HeroSection = () => {
         </h1>
         <img src={heroIllustration} alt="hero-section-img" />
         <div className="flex flex-col gap-2">
-          <div className="flex justify-between items-center bg-white rounded-lg py-4 px-2">
-            🔍
+          <div className="flex justify-between items-center bg-white rounded-lg p-2">
+            <MagnifyingGlassIcon className="size-6 text-primery-shade-1" />
             <input
               type="text"
               placeholder="چه میخواهید یاد بگیرید؟"
               className="outline-none text-primery placeholder:text-primery-shade-1"
             />
             <div className="bg-primery rounded-sm size-8 flex justify-center items-center">
-              ⬅️
+              <ArrowLeftIcon className="size-5 text-white" />
             </div>
           </div>
           <p className="text-primery-shade-1 text-xs">

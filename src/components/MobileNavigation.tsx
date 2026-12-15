@@ -1,3 +1,5 @@
+import { Bars3Icon } from "@heroicons/react/24/outline";
+
 const MobileNavigation = () => {
   return (
     <nav className="flex justify-between items-center container py-2 bg-white">
@@ -8,8 +10,8 @@ const MobileNavigation = () => {
         <p className="text-primery font-black text-xl">وردنت</p>
       </div>
 
-      <div className="border border-primery size-8 rounded-sm flex items-center justify-center">
-        🟰
+      <div className="size-8 flex items-center justify-center">
+        <Bars3Icon />
       </div>
     </nav>
   );
