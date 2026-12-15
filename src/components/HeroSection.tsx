@@ -11,7 +11,7 @@ const HeroSection = () => {
           مهارت بیاموزید. آینده را بسازید.
         </h1>
         <img
-          src="src\assets\img\hero-section-illustration.png"
+          src="./src/assets/img/hero-section-illustration.png"
           alt="hero-section-img"
         />
         <div className="flex flex-col gap-2">
