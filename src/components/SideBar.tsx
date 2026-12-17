@@ -1,6 +1,5 @@
 import {
   ArrowLeftIcon,
-  XMarkIcon,
   MagnifyingGlassIcon,
   SunIcon,
   MoonIcon,
