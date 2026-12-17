@@ -8,7 +8,7 @@ import {
 const SideBar = () => {
   return (
     <aside
-      className={`w-full overflow-scroll h-250  bg-primery-bg-color fixed  left-0 right-0 bottom-0 top-12 `}>
+      className={`w-full overflow-scroll h-screen pb-20  bg-primery-bg-color fixed  left-0 right-0 bottom-0 top-12 `}>
       <div className="container">
         <div className="flex flex-col gap-8 mt-8">
           <div className="flex justify-between items-center bg-white rounded-lg p-3">
