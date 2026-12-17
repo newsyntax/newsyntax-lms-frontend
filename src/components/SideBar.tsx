@@ -4,8 +4,10 @@ import {
   SunIcon,
   MoonIcon,
 } from "@heroicons/react/24/outline";
+import { useState } from "react";
 
 const SideBar = () => {
+  const [themeMode, setThemeMode] = useState("light");
   return (
     <aside
       className={`w-full overflow-scroll h-screen pb-20  bg-primery-bg-color fixed  left-0 right-0 bottom-0 top-12 `}>
@@ -74,11 +76,17 @@ const SideBar = () => {
             </a>
           </div>
           <div className="flex items-center justify-between bg-primery-tint-1 p-2 rounded-lg">
-            <button className="flex items-center justify-center gap-2  w-1/2 text-primery  rounded-md py-4 px-8 bg-white">
+            <button
+              id="light"
+              onClick={() => setThemeMode("light")}
+              className={`flex items-center justify-center gap-2  w-1/2 text-primery  rounded-md py-4 px-8 ${themeMode === "light" ? "bg-white" : "bg-none"}`}>
               <SunIcon className="size-8" />
               <span>روشن</span>
             </button>
-            <button className="flex items-center justify-center gap-2  w-1/2 text-primery  rounded-md py-4 px-8">
+            <button
+              id="dark"
+              onClick={() => setThemeMode("dark")}
+              className={`flex items-center justify-center gap-2  w-1/2 text-primery  rounded-md py-4 px-8 ${themeMode === "dark" ? "bg-white" : "bg-none"}`}>
               <MoonIcon className="size-8" />
               <span>تیره</span>
             </button>
