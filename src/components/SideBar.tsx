@@ -8,19 +8,8 @@ import {
 
 const SideBar = () => {
   return (
-    <aside className="w-full h-screen fixed  left-0 right-0 bottom-0 top-0 hidden">
-      <div className="flex justify-between items-center container py-2">
-        <div className="flex items-center gap-2">
-          <div className="bg-primery size-8 rounded-sm flex items-center justify-center">
-            🔰
-          </div>
-          <p className="text-primery font-black text-xl">وردنت</p>
-        </div>
-
-        <div className="size-8 flex items-center justify-center">
-          <XMarkIcon />
-        </div>
-      </div>
+    <aside
+      className={`w-full h-screen  bg-primery-bg-color fixed  left-0 right-0 bottom-0 top-12 `}>
       <div className="container">
         <div className="flex flex-col gap-8 mt-8">
           <div className="flex justify-between items-center bg-white rounded-lg p-3">

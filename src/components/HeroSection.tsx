@@ -5,7 +5,7 @@ import { SparklesIcon } from "@heroicons/react/24/solid";
 
 const HeroSection = () => {
   return (
-    <div className="container">
+    <div className="container mt-14">
       <div className="mt-8 flex flex-col gap-8">
         <span className="p-2  w-fit flex flex-row-reverse items-center gap-2  bg-primery-tint-1 border border-primery text-sm rounded-full text-primery">
           اندکی کنجکاوی، آینده‌ای تازه
