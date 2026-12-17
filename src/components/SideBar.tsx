@@ -78,15 +78,21 @@ const SideBar = () => {
           <div className="flex items-center justify-between bg-primery-tint-1 p-2 rounded-lg">
             <button
               id="light"
-              onClick={() => setThemeMode("light")}
-              className={`flex items-center justify-center gap-2  w-1/2 text-primery  rounded-md py-4 px-8 ${themeMode === "light" ? "bg-white" : "bg-none"}`}>
+              onClick={() => {
+                setThemeMode("light");
+                localStorage.setItem("themeMode", "light");
+              }}
+              className={`outline-none flex items-center justify-center gap-2  w-1/2 text-primery  rounded-md py-4 px-8 ${themeMode === "light" ? "bg-white" : "bg-none"}`}>
               <SunIcon className="size-8" />
               <span>روشن</span>
             </button>
             <button
               id="dark"
-              onClick={() => setThemeMode("dark")}
-              className={`flex items-center justify-center gap-2  w-1/2 text-primery  rounded-md py-4 px-8 ${themeMode === "dark" ? "bg-white" : "bg-none"}`}>
+              onClick={() => {
+                setThemeMode("dark");
+                localStorage.setItem("themeMode", "dark");
+              }}
+              className={`outline-none flex items-center justify-center gap-2  w-1/2 text-primery  rounded-md py-4 px-8 ${themeMode === "dark" ? "bg-white" : "bg-none"}`}>
               <MoonIcon className="size-8" />
               <span>تیره</span>
             </button>
