@@ -2,7 +2,7 @@
 
 html {
   direction: rtl;
-  @apply bg-primery-bg-color font-vazir font-medium;
+  @apply bg-primery-bg-color font-vazir font-medium text-primery;
 }
 
 @font-face {
